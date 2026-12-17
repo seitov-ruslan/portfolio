@@ -67,8 +67,8 @@ ul.plain li{margin-bottom:8px;font-size:16px}
 .journal .spread{margin-top:16px}
 
 /* Фото в первом блоке */
-.photos{display:flex;gap:10px;margin-top:36px}
-.photos img{display:block;width:calc((100% - 20px)/3);max-width:200px;aspect-ratio:3/2;object-fit:cover;background:var(--line)}
+.photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:660px;margin-top:36px}
+.photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--line)}
 
 footer{border-top:3px solid var(--ink);padding:40px 0 60px;font-size:15px}
 footer p{margin:0 0 6px}
@@ -106,10 +106,10 @@ footer p{margin:0 0 6px}
   <a class="btn noprint" href="https://t.me/ch0sen_f3w">Написать мне</a>
   <a class="btn alt noprint" href="portfolio.pdf">Скачать PDF</a>
 
-  <div style="display:flex;gap:10px;margin-top:36px">
-    <img src="img/photo1.jpg" alt="Лекция в чайной, фото 1" width="300" height="200" style="object-fit:cover">
-    <img src="img/photo2.jpg" alt="Лекция в чайной, фото 2" width="300" height="200" style="object-fit:cover">
-    <img src="img/photo3.jpg" alt="Лекция в чайной, фото 3" width="300" height="200" style="object-fit:cover">
+  <div class="photos">
+    <img src="img/photo1.jpg" alt="Лекция в чайной, фото 1">
+    <img src="img/photo2.jpg" alt="Лекция в чайной, фото 2">
+    <img src="img/photo3.jpg" alt="Лекция в чайной, фото 3">
   </div>
 </header>
 
