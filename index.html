@@ -53,6 +53,27 @@ section{padding:56px 0 60px;border-top:3px solid var(--ink)}
 .talk p{margin:0 0 4px;font-size:15px;line-height:1.5}
 .talk .what{font-weight:700}
 
+/* Таблица выступлений */
+.talks-summary{margin:0 0 20px;max-width:40em}
+.talks-table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.talks-table th{text-align:left;font:600 12px/1.3 var(--head);padding:0 14px 10px 0;border-bottom:3px solid var(--ink)}
+.talks-table td{padding:14px 14px 14px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.talks-table .date{white-space:nowrap;width:1%}
+.talks-table .topic{font-weight:700}
+.talks-table .topic small{display:block;font-weight:400;font-size:13px}
+.talks-table .links a{margin-right:12px;white-space:nowrap}
+@media(max-width:640px){
+  .talks-table thead{position:absolute;left:-9999px}
+  .talks-table,.talks-table tbody{display:block;width:100%}
+  .talks-table tr{display:flex;flex-direction:column;padding:14px 0;border-bottom:1px solid var(--line)}
+  .talks-table td{display:block;padding:0;border:0;width:auto}
+  .talks-table .topic{order:1;margin-bottom:4px}
+  .talks-table .date{order:2;white-space:normal;width:auto}
+  .talks-table .place{order:3}
+  .talks-table .links{order:4;margin-top:6px}
+}
+@media print{.talks-table tr{break-inside:avoid}}
+
 /* Форматы и опыт */
 .card{background:var(--paper);padding:22px 22px 14px}
 .card p{margin:0 0 12px;font-size:15px}
@@ -70,13 +91,13 @@ ul.plain li{margin-bottom:8px;font-size:16px}
 .photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;max-width:660px;margin-top:36px}
 .photos img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;background:var(--line)}
 
+footer{border-top:3px solid var(--ink);padding:40px 0 60px;font-size:15px}
+footer p{margin:0 0 6px}
+
 @media(max-width:560px){
   .photos{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;max-width:none}
   .photos img{flex:0 0 72%;scroll-snap-align:start}
 }
-  
-footer{border-top:3px solid var(--ink);padding:40px 0 60px;font-size:15px}
-footer p{margin:0 0 6px}
 
 /* ===== ПЕЧАТЬ / PDF: Ctrl+P → «Сохранить как PDF» ===== */
 @page{size:A4;margin:14mm}
@@ -188,6 +209,96 @@ footer p{margin:0 0 6px}
     </article>
 
   </div>
+
+<h3 style="margin-top:56px;font-size:18px">Все выступления 2026 года</h3>
+<p class="talks-summary">13 выступлений на пяти площадках.</p>
+
+<table class="talks-table">
+  <thead>
+    <tr><th>Дата</th><th>Тема</th><th>Место</th><th>Ссылки</th></tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td class="date">18.12.2026</td>
+      <td class="topic">Традиционные и современные праздники Японии</small></td>
+      <td class="place">Чайная «Два дракона»</td>
+      <td class="links"><a href="https://t.me/two_dragons_tea/2606" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+    <tr>
+      <td class="date">12.12.2026</td>
+      <td class="topic">Индийская мифология<small>выступал в качестве чайного мастера</small></td>
+      <td class="place">Чайная «Два дракона»</td>
+      <td class="links"><a href="https://t.me/two_dragons_tea/2582" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+    <tr>
+      <td class="date">24.11.2026</td>
+      <td class="topic">Шахерезада. Искусство рассказывать</td>
+      <td class="place">Поликультурный клуб Aesthera</td>
+      <td class="links"><a href="https://www.instagram.com/share/GPYhAoIbr" target="_blank" rel="noopener">Instagram</a></td>
+    </tr>
+    <tr>
+      <td class="date">10.10.2026</td>
+      <td class="topic">Древнее японское искусство пиара 2</td>
+      <td class="place">Чайная «Два дракона»</td>
+      <td class="links"><a href="https://t.me/two_dragons_tea/2414" target="_blank" rel="noopener">Telegram</a><a href="https://t.me/two_dragons_tea/2430" target="_blank" rel="noopener">фото</a></td>
+    </tr>
+    <tr>
+      <td class="date">18.09.2026</td>
+      <td class="topic">Новые религии Японии</td>
+      <td class="place">Чайная «Два дракона»</td>
+      <td class="links"><a href="https://t.me/two_dragons_tea/2354" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+    <tr>
+      <td class="date">15.09.2026</td>
+      <td class="topic">Ремесло и искусство в Японии</td>
+      <td class="place">Пицца-бар «Актру Файр Пицца»</td>
+      <td class="links"><a href="https://t.me/aktruepizza/2018" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+    <tr>
+      <td class="date">21.08.2026</td>
+      <td class="topic">Философия и эстетика японской керамики</td>
+      <td class="place">Чайная «Два дракона»</td>
+      <td class="links"><a href="https://t.me/two_dragons_tea/2295" target="_blank" rel="noopener">Telegram</a><a href="https://t.me/two_dragons_tea/2319" target="_blank" rel="noopener">фото</a></td>
+    </tr>
+    <tr>
+      <td class="date">18.08.2026</td>
+      <td class="topic">Японские религии</td>
+      <td class="place">Пицца-бар «Актру Файр Пицца»</td>
+      <td class="links"><a href="https://t.me/aktruepizza/1863" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+    <tr>
+      <td class="date">16.07.2026</td>
+      <td class="topic">Женщины, скандалы и мемы японской политики</td>
+      <td class="place">Пицца-бар «Актру Файр Пицца»</td>
+      <td class="links"><a href="https://t.me/aktruepizza/1681" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+    <tr>
+      <td class="date">30.05.2026</td>
+      <td class="topic">Японское ремесло как культурное наследие</td>
+      <td class="place">Фестиваль «Рядом»</td>
+      <td class="links"><a href="https://vk.ru/wall-237125910_80" target="_blank" rel="noopener">ВКонтакте</a></td>
+    </tr>
+    <tr>
+      <td class="date">22.05.2026</td>
+      <td class="topic">Чай и чань имеют один вкус: чань-буддизм в культуре Востока</td>
+      <td class="place">Чайная «Два дракона»</td>
+      <td class="links"><a href="https://vk.ru/wall-221984342_3377" target="_blank" rel="noopener">ВКонтакте</a><a href="https://t.me/two_dragons_tea/2085" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+    <tr>
+      <td class="date">14.04.2026</td>
+      <td class="topic">Древнее японское искусство пиара: как Япония стала всемирным брендом</td>
+      <td class="place">Пицца-бар «Актру Файр Пицца»</td>
+      <td class="links"><a href="https://t.me/aktruepizza/1103" target="_blank" rel="noopener">Telegram</a><a href="https://t.me/aktruepizza/1163" target="_blank" rel="noopener">фото</a></td>
+    </tr>
+    <tr>
+      <td class="date">23.03.2026</td>
+      <td class="topic">Полный дзен. Что такое «дзен» и чему он может нас научить</td>
+      <td class="place">Бар «Co.Mein»</td>
+      <td class="links"><a href="https://vk.ru/wall-153659387_5036" target="_blank" rel="noopener">ВКонтакте</a><a href="https://t.me/comeincafe/1932" target="_blank" rel="noopener">Telegram</a></td>
+    </tr>
+  </tbody>
+</table>
+
 </section>
 
 <!-- ===== ФОРМАТЫ: что вы предлагаете чайной ===== -->
